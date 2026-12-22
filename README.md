@@ -1,9 +1,5 @@
 # claude-code-mcp
 
-> **This is a fork of [`xihuai18/claude-code-mcp`](https://github.com/xihuai18/claude-code-mcp)** with two small, test-covered fixes to `claude_code_check` polling (stuck cursor on oversized events under `maxBytes`, plus a new `filteredEventCount` field for transparency). See [`FORK_CHANGES.md`](./FORK_CHANGES.md) for full details in English and Spanish.
->
-> **Este es un fork de [`xihuai18/claude-code-mcp`](https://github.com/xihuai18/claude-code-mcp)** con dos arreglos pequeños, cubiertos por tests, al polling de `claude_code_check` (cursor atascado con eventos sobredimensionados bajo `maxBytes`, más un campo nuevo `filteredEventCount` para transparencia). Ver [`FORK_CHANGES.md`](./FORK_CHANGES.md) para el detalle completo en inglés y español.
-
 [![npm version](https://img.shields.io/npm/v/@leo000001/claude-code-mcp.svg)](https://www.npmjs.com/package/@leo000001/claude-code-mcp)
 [![license](https://img.shields.io/npm/l/@leo000001/claude-code-mcp.svg)](https://github.com/xihuai18/claude-code-mcp/blob/HEAD/LICENSE)
 [![node](https://img.shields.io/node/v/@leo000001/claude-code-mcp.svg)](https://nodejs.org)
